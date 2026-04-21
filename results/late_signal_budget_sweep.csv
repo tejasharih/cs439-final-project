@@ -1,0 +1,13 @@
+dataset,method,budget,avg_tokens,accuracy,macro_f1
+late_signal,Head,8,8.0,0.2768,0.2734
+late_signal,Tail,8,8.0,0.2857,0.2847
+late_signal,Keyword,8,8.0,1.0,1.0
+late_signal,Head,12,12.0,0.2768,0.2734
+late_signal,Tail,12,12.0,0.7232,0.7187
+late_signal,Keyword,12,12.0,1.0,1.0
+late_signal,Head,16,16.0,0.3036,0.2939
+late_signal,Tail,16,16.0,1.0,1.0
+late_signal,Keyword,16,16.0,1.0,1.0
+late_signal,Head,24,24.0,0.2857,0.2789
+late_signal,Tail,24,24.0,1.0,1.0
+late_signal,Keyword,24,24.0,1.0,1.0

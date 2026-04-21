@@ -3,8 +3,8 @@
 This repository contains our CS 439 final project codebase.
 
 The current project direction studies token optimization for budget-constrained
-text classification. We compare multiple prompt-compression strategies on a
-support-ticket routing benchmark and measure how much downstream performance is
+text classification. We compare multiple prompt-compression strategies on two
+support-ticket routing benchmarks and measure how much downstream performance is
 preserved under tight token budgets.
 
 ## Current Project Question
@@ -17,6 +17,11 @@ We currently compare:
 - head truncation
 - tail truncation
 - keyword-based compression
+
+We currently evaluate these on:
+
+- `late_signal`: important label words appear late in the message
+- `noisy_mixed`: issue phrases move around and distractor content is added
 
 ## Repository Layout
 
@@ -41,6 +46,8 @@ This generates:
 - `results/token_budget_sweep.csv`
 - `results/token_summary.csv`
 - `results/token_examples.csv`
+- `results/late_signal_results.csv`
+- `results/noisy_mixed_results.csv`
 - `results/token_accuracy_chart.png`
 - `results/token_budget_curve.png`
 
@@ -55,5 +62,5 @@ PYTHONPATH=src python3 -m unittest tests/test_pipeline.py
 
 - The repo name is intentionally generic so the team can pivot project scope if
   needed without renaming the submission repository.
-- The current code is modular enough to support replacing the synthetic dataset
-  with a real dataset later.
+- The current code is modular enough to support replacing the synthetic
+  benchmarks with a real dataset later.

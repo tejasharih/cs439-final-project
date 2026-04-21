@@ -1,5 +1,9 @@
-variant,avg_tokens,accuracy,macro_f1
-Full Text,60.57,1.0,1.0
-Head-12,12.0,0.2768,0.2734
-Tail-12,12.0,0.7232,0.7187
-Keyword-12,12.0,1.0,1.0
+variant,avg_tokens,accuracy,macro_f1,dataset
+Full Text,60.57,1.0,1.0,late_signal
+Head-12,12.0,0.2768,0.2734,late_signal
+Tail-12,12.0,0.7232,0.7187,late_signal
+Keyword-12,12.0,1.0,1.0,late_signal
+Full Text,73.16,1.0,1.0,noisy_mixed
+Head-12,12.0,0.3203,0.2701,noisy_mixed
+Tail-12,12.0,0.5469,0.5409,noisy_mixed
+Keyword-12,12.0,1.0,1.0,noisy_mixed
