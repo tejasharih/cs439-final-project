@@ -1,0 +1,5 @@
+variant,avg_tokens,accuracy,macro_f1
+Full Text,60.57,1.0,1.0
+Head-12,12.0,0.2768,0.2734
+Tail-12,12.0,0.7232,0.7187
+Keyword-12,12.0,1.0,1.0
